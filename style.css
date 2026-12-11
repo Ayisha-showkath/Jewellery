@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Solway", serif;
+    background-color: #fffaf0;
+}
+
+/* Header */
+header {
+    background-color: #4a2511;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: white;
+    margin-top: 8px;
+}
+.Elegance{
+    color: bisque;
+}
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: rgb(190, 190, 54);
+    box-shadow: 0px 1px 15px;
+}
+
+#check {
+    display: none;
+
+}
+
+.icons {
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 1%;
+    display: none;
+
+}
+
+/* Navigation */
+.navlinks {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link:hover {
+    color: green;
+}
+
+nav {
+    background-color: #c49a36;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4a2511;
+}
+
+/* Banner */
+.banner {
+    height: 350px;
+    background:
+        url("./image/bgneck.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 40px;
+    color: gold;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* Products */
+.products {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products h2 {
+    color: #6b3b17;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #ccc;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+}
+
+.card h3 {
+    color: #6b3b17;
+    margin: 15px;
+}
+
+.card p {
+    color: #555;
+    margin: 10px;
+}
+
+.price {
+    color: #b8860b;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.card button {
+    background-color: #9b681c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 12px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #4a2511;
+}
+
+/* About Section */
+.about {
+    background-color: #f4e5c3;
+    padding: 40px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #6b3b17;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background-color: #4a2511;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+footer a {
+    color: gold;
+    text-decoration: none;
+}
+
+@media(max-width: 768px) {
+    .icons {
+        display: flex;
+    }
+
+    #cancelIcon {
+        display: none;
+
+    }
+
+    #check:checked~.icons #menuIcon {
+        display: none;
+    }
+
+    #check:checked~.icons #cancelIcon {
+        display: flex;
+    }
+
+    .navlinks {
+        display: none;
+        position: absolute;
+        top: 25%;
+        left: 0px;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .links {
+        line-height: 1.8rem;
+        text-align: center;
+    }
+
+    .link {
+        color: white;
+    }
+
+    #check:checked~.navlinks {
+        display: block;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
